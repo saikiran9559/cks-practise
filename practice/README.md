@@ -23,8 +23,9 @@ against the clock, verify grades it, cleanup resets it.
 5. `bash lab.sh verify`: per-check pass/fail, exit 0 = all green.
 6. `bash lab.sh cleanup` before the next drill.
 
-`solution.sh` is the worked answer with the diagnosis path in its
-comments; read it after verify, not instead of trying.
+`solution.sh` is the runnable worked answer; `solution.md` is its
+prose walkthrough explaining the diagnosis path and the why behind
+each step. Read them after verify, not instead of trying.
 
 ## Playground: KillerCoda works for almost everything
 

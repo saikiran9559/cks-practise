@@ -47,13 +47,14 @@ scenarios often need node access (AppArmor profiles, kube-bench fixes,
 Falco, kubelet config): those must say 2-node playground or state they
 touch the controlplane node directly.
 
-## File contract (3 files per scenario + README row)
+## File contract (4 files per scenario + README row)
 
 ```
 practice/<domain>/NN-<slug>/
 ├── question.md    # the exam task
 ├── lab.sh         # ONE runner, three modes (see below)
-└── solution.sh    # runnable worked answer, comments carry the diagnosis path
+├── solution.sh    # runnable worked answer, comments carry the diagnosis path
+└── solution.md    # prose walkthrough: the WHY behind each solution.sh step
 ```
 
 lab.sh structure: three functions + a dispatcher, invoked as
@@ -165,6 +166,24 @@ answer; the full answer lives in solution.sh.
   field matters). Where YAML comes from a docs page, name the search
   term, since that is what works in the exam.
 
+**solution.md** (the teaching document; solution.sh is the runnable
+form, solution.md is the explanation):
+- Follow the structure of
+  `~/Documents/personal/CKA-Notes/practice/storage/02-pvc-pending-fix/solution.md`:
+  title `# Scenario NN walkthrough: <title>`, one intro line saying
+  solution.sh runs the fix end to end and this file explains it, a
+  `## The mental model first` section with the concept the scenario
+  drills, then `## Step N: <action>` sections, and a closing
+  `## What to remember for the exam` bullet list.
+- Each step: the command block, what its output is EXPECTED to show,
+  and why the next command follows from it. The narrative is the
+  diagnosis path, not a command dump.
+- Call out the traps at the step where they bite (immutable fields,
+  ordering constraints, which file wins) and name the docs search
+  term where YAML comes from a docs page.
+- The last step runs `bash lab.sh verify` and states what all-green
+  proves.
+
 **cleanup.sh** (tolerant: `set -u`, `|| true` everywhere):
 - Delete in dependency order: pods, then PVCs, then PVs, then
   namespaces. Restore component backups and any cluster state changed
@@ -180,5 +199,7 @@ use em dashes in any generated text.
 A scenario is done when: setup -> solution -> verify passes all green
 on a fresh playground; setup -> verify (no solution) fails at least one
 check; question.md alone (without reading the scripts) is enough to
-solve it; and the verifier cannot be satisfied by bypassing the
-intended lesson.
+solve it; the verifier cannot be satisfied by bypassing the intended
+lesson; and solution.md teaches the diagnosis path well enough that a
+student who failed the scenario understands WHY, not just what to
+type.
