@@ -64,6 +64,11 @@ Constraints:
 - [ ] `/opt/course/audit/deleter.txt` names the deleting service account
 - [ ] Secret `vault-token` is gone and not recreated
 
+## Reference docs (allowed in the exam)
+
+- https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/ (Ctrl+F "audit-policy-file")
+- https://kubernetes.io/docs/tasks/debug/debug-cluster/audit/ (Ctrl+F "omitStages")
+
 ## Hints
 
 <details><summary>Hint 1: apiserver will not come back?</summary>

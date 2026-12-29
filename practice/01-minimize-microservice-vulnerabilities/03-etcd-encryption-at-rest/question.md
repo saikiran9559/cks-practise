@@ -36,6 +36,11 @@ secret; the point is re-encrypting what already exists.
 - [ ] `vault/db-creds` bytes in etcd start with `k8s:enc:aescbc:v1:key1`
 - [ ] a brand-new secret is also stored encrypted
 
+## Reference docs (allowed in the exam)
+
+- https://kubernetes.io/docs/tasks/administer-cluster/encrypt-data/ (Ctrl+F "EncryptionConfiguration")
+- https://kubernetes.io/docs/tasks/administer-cluster/encrypt-data/ (Ctrl+F "verifying that data is encrypted")
+
 ## Hints
 <details><summary>Hint 1: where to look</summary>
 kubernetes.io docs: search "encrypt data at rest"; the page carries a

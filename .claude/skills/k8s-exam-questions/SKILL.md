@@ -2,8 +2,9 @@
 name: k8s-exam-questions
 description: >
   Generate graded Kubernetes certification practice scenarios (CKA/CKAD/CKS
-  style) as self-contained folders with question.md, setup.sh, verify.sh,
-  solution.sh, and cleanup.sh, following this repo's practice/ conventions.
+  style) as self-contained folders with question.md (task, reference docs,
+  hints), lab.sh (setup/verify/cleanup), solution.sh, and solution.md,
+  following this repo's practice/ conventions.
   Use this skill whenever the user asks to create practice questions, drills,
   scenarios, labs, or mock exam tasks for Kubernetes topics (storage, RBAC,
   networking, troubleshooting, scheduling, etcd, upgrades, ...), asks to "add
@@ -107,6 +108,10 @@ be bypassed>
 ## Acceptance criteria
 - [ ] <one line per thing verify.sh checks>
 
+## Reference docs (allowed in the exam)
+- <url> (Ctrl+F "<search term that jumps to the needed section>")
+- <1-3 links total, most specific page first>
+
 ## Hints
 <details><summary>Hint 1: <where to look></summary>...</details>
 <details><summary>Hint 2: <the mechanism></summary>...</details>
@@ -114,6 +119,18 @@ be bypassed>
 
 Hints go from "where to look" to "the fix" without ever being the full
 answer; the full answer lives in solution.sh.
+
+Reference docs rules: every question.md MUST carry a "Reference docs"
+section with 1-3 links, because the real exam is open book and finding
+the right page fast is part of the skill being drilled. Only sites the
+exam policy allows: kubernetes.io/docs (and blog), the tool docs for
+Trivy (trivy.dev / aquasecurity.github.io/trivy), Falco
+(falco.org/docs), AppArmor (gitlab.com/apparmor/apparmor/-/wikis),
+etcd (etcd.io/docs), Cilium (docs.cilium.io), kube-bench
+(github.com/aquasecurity/kube-bench). Each link gets the Ctrl+F search
+term that jumps to the section the task needs. Take verified
+paths/terms from the domain's notes folder (`0N-<domain>/`) where
+possible; never invent a URL.
 
 ## Authoring rules (each one exists because it bit us)
 

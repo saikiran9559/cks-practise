@@ -9,9 +9,9 @@ against the clock, verify grades it, cleanup resets it.
 | [01-minimize-microservice-vulnerabilities/](01-minimize-microservice-vulnerabilities/) | Minimize Microservice Vulnerabilities | 20% |
 | [02-supply-chain-security/](02-supply-chain-security/) | Supply Chain Security | 20% |
 | [03-monitoring-logging-runtime-security/](03-monitoring-logging-runtime-security/) | Monitoring, Logging, and Runtime Security | 20% |
-| [04-cluster-hardening/](04-cluster-hardening/) | Cluster Hardening | 15% |
-| [05-system-hardening/](05-system-hardening/) | System Hardening | 15% |
-| [06-cluster-setup/](06-cluster-setup/) | Cluster Setup | 10% |
+| [04-cluster-setup/](04-cluster-setup/) | Cluster Setup | 15% |
+| [05-cluster-hardening/](05-cluster-hardening/) | Cluster Hardening | 15% |
+| [06-system-hardening/](06-system-hardening/) | System Hardening | 10% |
 
 ## How to run a scenario
 

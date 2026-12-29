@@ -38,6 +38,11 @@ Constraints:
 - [ ] Writing to `/` inside the container fails (root fs is read-only)
 - [ ] The image is unchanged
 
+## Reference docs (allowed in the exam)
+
+- https://kubernetes.io/docs/tasks/configure-pod-container/security-context/ (Ctrl+F "capabilities")
+- https://kubernetes.io/docs/tasks/configure-pod-container/security-context/ (Ctrl+F "runAsNonRoot")
+
 ## Hints
 
 <details><summary>Hint 1: the crashloop is the teacher</summary>

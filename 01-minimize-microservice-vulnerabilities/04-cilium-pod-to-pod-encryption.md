@@ -1,10 +1,11 @@
-# Pod-to-pod encryption with Cilium
+# Pod-to-pod encryption: Cilium WireGuard (and Istio mTLS)
 
 When it shows up: "enable transparent encryption between pods",
 "verify traffic between nodes is encrypted", "which encryption mode is
-Cilium using". Docs: docs.cilium.io is ALLOWED in the exam; search
-"encryption wireguard" there
-(`/security/network/encryption-wireguard/`).
+Cilium using". The curriculum item names both Cilium and Istio; Cilium
+is the hands-on one to drill, Istio is below for recognition. Docs:
+docs.cilium.io is ALLOWED in the exam; search "encryption wireguard"
+there (`/security/network/encryption-wireguard/`).
 
 Cilium encrypts pod traffic that crosses NODES, transparently to the
 app. Two modes: WireGuard (simple, no key management, the one the
@@ -46,6 +47,30 @@ cilium status | grep -i encrypt
 
 On a node: `ip link show cilium_wg0` and `wg show` (if wg tools
 installed) show the tunnel.
+
+## The Istio way (know it, do not drill it)
+
+Istio encrypts pod-to-pod traffic with mutual TLS between its sidecar
+proxies: each workload gets a certificate from istiod, and a
+PeerAuthentication resource controls the mode.
+
+```yaml
+apiVersion: security.istio.io/v1
+kind: PeerAuthentication
+metadata:
+  name: default
+  namespace: istio-system   # mesh-wide when placed here
+spec:
+  mtls:
+    mode: STRICT            # PERMISSIVE (default) accepts plaintext too
+```
+
+The contrast worth remembering: Cilium encrypts at the network layer
+(node-to-node tunnels, no app changes, no sidecars), Istio encrypts at
+the application layer (mTLS between sidecars, adds identity and
+authz). If a task hands you a cluster with Istio installed and says
+"enforce encryption between services", the answer is STRICT mTLS via
+PeerAuthentication; otherwise expect Cilium.
 
 ## Traps
 

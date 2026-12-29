@@ -38,6 +38,11 @@ touch other namespaces.
 - [ ] `/opt/candidate/shipping-vulnerable.txt` lists exactly the
       scaled-down names, one per line, sorted
 
+## Reference docs (allowed in the exam)
+
+- https://trivy.dev/latest/docs/scanner/vulnerability/ (Ctrl+F "severity")
+- https://trivy.dev/latest/docs/configuration/filtering/ (Ctrl+F "exit-code")
+
 ## Hints
 
 <details><summary>Hint 1: where to look</summary>

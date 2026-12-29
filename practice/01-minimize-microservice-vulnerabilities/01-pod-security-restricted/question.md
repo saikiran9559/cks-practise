@@ -33,6 +33,12 @@ name.
 - [ ] privileged mode is gone, allowPrivilegeEscalation is false
 - [ ] all capabilities dropped, seccompProfile is RuntimeDefault
 
+## Reference docs (allowed in the exam)
+
+- https://kubernetes.io/docs/concepts/security/pod-security-standards/ (Ctrl+F "restricted")
+- https://kubernetes.io/docs/concepts/security/pod-security-admission/ (Ctrl+F "enforce")
+- https://kubernetes.io/docs/tasks/configure-pod-container/security-context/ (Ctrl+F "capabilities")
+
 ## Hints
 <details><summary>Hint 1: where to look</summary>
 `kubectl label ns ... pod-security.kubernetes.io/...` is all the

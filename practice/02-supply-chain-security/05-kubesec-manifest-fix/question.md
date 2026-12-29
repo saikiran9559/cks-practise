@@ -39,6 +39,11 @@ on its securityContext too.
       namespaces
 - [ ] running pod has runAsNonRoot and a read-only root filesystem
 
+## Reference docs (allowed in the exam)
+
+- https://kubesec.io/ (Ctrl+F "Example output")
+- https://kubernetes.io/docs/tasks/configure-pod-container/security-context/ (Ctrl+F "runAsNonRoot")
+
 ## Hints
 
 <details><summary>Hint 1: where to look</summary>

@@ -31,6 +31,11 @@ Wait for: `Environment ready`
 - [ ] `/etc/app-creds/user` is readable inside the pod and read-only
 - [ ] `APP_USER` env var resolves to `app-admin` inside the pod
 
+## Reference docs (allowed in the exam)
+
+- https://kubernetes.io/docs/concepts/configuration/secret/ (Ctrl+F "secretKeyRef")
+- https://kubernetes.io/docs/tasks/configmap-secret/managing-secret-using-kubectl/ (Ctrl+F "from-literal")
+
 ## Hints
 <details><summary>Hint 1: where to look</summary>
 `kubectl -n dev get secret legacy-token -o jsonpath='{.data.token}'`

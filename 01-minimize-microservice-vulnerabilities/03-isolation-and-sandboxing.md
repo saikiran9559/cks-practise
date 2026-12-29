@@ -65,7 +65,7 @@ Layered, one mechanism per layer:
 - Namespace per tenant, with ResourceQuota and LimitRange.
 - NetworkPolicy default-deny per namespace so tenants cannot reach
   each other (see
-  [../06-cluster-setup/01-network-policies.md](../06-cluster-setup/01-network-policies.md)).
+  [../04-cluster-setup/01-network-policies.md](../04-cluster-setup/01-network-policies.md)).
 - RBAC scoped to the tenant namespace only.
 - PSA `restricted` label on tenant namespaces.
 - Sandboxed runtime (above) for untrusted workloads; taints or

@@ -46,6 +46,11 @@ Constraints:
 - [ ] Falco service is active (restarted with the override loaded)
 - [ ] `/opt/course/falco/shell-alert.txt` contains a fired alert with `FALCO_CKS`, `container_id=` and `pod=shell-target`
 
+## Reference docs (allowed in the exam)
+
+- https://falco.org/docs/rules/ (Ctrl+F "falco_rules.local.yaml")
+- https://falco.org/docs/rules/supported-fields/ (Ctrl+F "user.name")
+
 ## Hints
 
 <details><summary>Hint 1: how overrides work</summary>

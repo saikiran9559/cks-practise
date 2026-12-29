@@ -33,6 +33,10 @@ Cilium setting.
 - [ ] agent status reports encryption mode Wireguard
 - [ ] `/root/cilium-encryption.txt` contains that status line
 
+## Reference docs (allowed in the exam)
+
+- https://docs.cilium.io/en/stable/security/network/encryption-wireguard/ (Ctrl+F "wireguard")
+
 ## Hints
 <details><summary>Hint 1: where to look</summary>
 docs.cilium.io (allowed in the exam): search "wireguard". With helm:

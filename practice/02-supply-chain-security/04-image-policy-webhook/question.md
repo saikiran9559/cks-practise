@@ -51,6 +51,10 @@ setup created.
 - [ ] apiserver is healthy (`kubectl get --raw /readyz` works)
 - [ ] `kubectl run` of any image is denied by the image policy
 
+## Reference docs (allowed in the exam)
+
+- https://kubernetes.io/docs/reference/access-authn-authz/admission-controllers/ (Ctrl+F "ImagePolicyWebhook")
+
 ## Hints
 
 <details><summary>Hint 1: where to look</summary>

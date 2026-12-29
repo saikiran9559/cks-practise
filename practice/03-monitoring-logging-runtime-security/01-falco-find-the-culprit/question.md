@@ -40,6 +40,11 @@ Constraints:
 - [ ] Both innocent deployments still have 1 ready replica each
 - [ ] The Falco service is still active
 
+## Reference docs (allowed in the exam)
+
+- https://falco.org/docs/rules/supported-fields/ (Ctrl+F "k8s.pod.name")
+- https://falco.org/docs/rules/ (Ctrl+F "output")
+
 ## Hints
 
 <details><summary>Hint 1: where to look</summary>

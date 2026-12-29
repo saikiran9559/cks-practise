@@ -28,6 +28,10 @@ into containerd under the handler name `runsc` (setup did this).
 - [ ] `dmesg` inside the pod mentions gVisor
 - [ ] `/root/gvisor-dmesg.txt` contains that gVisor line
 
+## Reference docs (allowed in the exam)
+
+- https://kubernetes.io/docs/concepts/containers/runtime-class/ (Ctrl+F "handler")
+
 ## Hints
 <details><summary>Hint 1: where to look</summary>
 kubernetes.io docs: search "runtimeclass". Two fields matter:

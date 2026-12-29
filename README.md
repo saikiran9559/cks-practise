@@ -23,9 +23,12 @@ linked from the checklist.
 | `01-minimize-microservice-vulnerabilities/` | Minimize Microservice Vulnerabilities | 20% |
 | `02-supply-chain-security/` | Supply Chain Security | 20% |
 | `03-monitoring-logging-runtime-security/` | Monitoring, Logging, and Runtime Security | 20% |
-| `04-cluster-hardening/` | Cluster Hardening | 15% |
-| `05-system-hardening/` | System Hardening | 15% |
-| `06-cluster-setup/` | Cluster Setup | 10% |
+| `04-cluster-setup/` | Cluster Setup | 15% |
+| `05-cluster-hardening/` | Cluster Hardening | 15% |
+| `06-system-hardening/` | System Hardening | 10% |
+
+Weights follow the official CNCF curriculum
+(github.com/cncf/curriculum, CKS_Curriculum.pdf).
 
 A `practice/` folder will collect hands-on drills and mock exam runs,
 mirroring the CKA-Notes repo.

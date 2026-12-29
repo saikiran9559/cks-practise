@@ -43,6 +43,11 @@ Do not rename, move, or delete the file. Keep the app files
 - [ ] no `ADD` instruction; `COPY` used instead
 - [ ] last `USER` instruction is `10001`
 
+## Reference docs (allowed in the exam)
+
+- https://docs.docker.com/build/building/best-practices/ (Ctrl+F "apt-get")
+- https://docs.docker.com/reference/dockerfile/ (Ctrl+F "USER")
+
 ## Hints
 
 <details><summary>Hint 1: where to look</summary>

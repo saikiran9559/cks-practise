@@ -14,6 +14,5 @@ topic's notes.
 - [ ] Understand and implement isolation techniques (multi-tenancy,
   sandboxed containers: gVisor/runsc, Kata; RuntimeClass):
   [03-isolation-and-sandboxing.md](03-isolation-and-sandboxing.md)
-- [ ] Implement Pod-to-Pod encryption using Cilium (WireGuard /
-  transparent encryption):
+- [ ] Implement Pod-to-Pod encryption (Cilium WireGuard, Istio mTLS):
   [04-cilium-pod-to-pod-encryption.md](04-cilium-pod-to-pod-encryption.md)

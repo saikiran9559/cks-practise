@@ -41,6 +41,11 @@ formats are graded exactly.
 - [ ] `scan-result.json` exists, is valid JSON trivy output, and was
       produced by scanning the SBOM (not the image directly)
 
+## Reference docs (allowed in the exam)
+
+- https://trivy.dev/latest/docs/supply-chain/sbom/ (Ctrl+F "spdx-json")
+- https://trivy.dev/latest/docs/target/sbom/ (Ctrl+F "trivy sbom")
+
 ## Hints
 
 <details><summary>Hint 1: where to look</summary>
